@@ -1,0 +1,72 @@
+name: 紫格库存 · Android 测试包
+
+"on":
+  workflow_dispatch:
+  push:
+    branches: ['**']
+
+permissions:
+  contents: read
+
+env:
+  FLUTTER_VERSION: '3.44.4'
+
+jobs:
+  cn-debug:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    defaults:
+      run:
+        working-directory: app
+        shell: bash
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3 # v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@9fc6c4e9069bf8d3d10b2204b1fb8f6ef7065407 # v3
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # 上游 CI 使用的 v2 提交
+        with:
+          channel: stable
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+      - name: 准备 Android SDK 和 Flutter 构建工具
+        run: |
+          sdkmanager 'platform-tools' 'platforms;android-36' 'build-tools;36.0.0' 'ndk;28.2.13676358'
+          flutter config --android-sdk "$ANDROID_HOME" --jdk-dir "$JAVA_HOME"
+          flutter precache --android
+          flutter --version
+      - name: 锁定依赖并生成本地化资源
+        run: |
+          flutter pub get --enforce-lockfile
+          flutter gen-l10n
+          git diff --exit-code -- pubspec.lock
+      - name: 静态分析
+        run: flutter analyze --no-pub
+      - name: 单元和界面测试
+        run: flutter test --no-pub
+      - name: 构建中国渠道调试包
+        # Flutter 3.44.4 从 SDK 补齐缺失的 gradlew 和 wrapper.jar，保留已提交的版本和校验值。
+        run: |
+          flutter build apk --debug --no-pub --flavor cn --dart-define=AVA_CHANNEL=cn
+          git diff --exit-code -- pubspec.lock android/gradle/wrapper/gradle-wrapper.properties
+      - name: 检查签名和安装包身份
+        run: |
+          apk=build/app/outputs/flutter-apk/app-cn-debug.apk
+          tools="$ANDROID_HOME/build-tools/36.0.0"
+          test -s "$apk"
+          "$tools/apksigner" verify --verbose "$apk"
+          "$tools/aapt" dump badging "$apk" > "$RUNNER_TEMP/apk-info.txt"
+          grep -F "package: name='cn.local.violetava.dev'" "$RUNNER_TEMP/apk-info.txt"
+          grep -F "application-label:'紫格库存（测试）'" "$RUNNER_TEMP/apk-info.txt"
+          sha256sum "$apk" >> "$GITHUB_STEP_SUMMARY"
+      - name: 仅保留已验证的 APK
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: VioletAVA-cn-debug-${{ github.run_number }}
+          path: app/build/app/outputs/flutter-apk/app-cn-debug.apk
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7

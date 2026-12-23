@@ -1,0 +1,1116 @@
+{
+  "@@locale": "en",
+  "appTitle": "AVA",
+  "navAccounts": "Accounts",
+  "navSettings": "Settings",
+  "unlockTitle": "Unlock",
+  "unlockPrompt": "Enter your encryption passkey",
+  "unlockButton": "Unlock",
+  "unlockInvalid": "That passkey is invalid.",
+  "unlockWithBiometric": "Unlock with biometrics / device PIN",
+  "unlockLoading": "Decrypting…",
+  "unlockCantUnlock": "Can't unlock?",
+  "resetVaultTitle": "Reset encrypted data",
+  "resetVaultBody": "This deletes every account entry and encryption key stored on this device; afterwards you re-import your maFile backups. Your Steam accounts and their authenticators are not affected.\n\nUse this when the correct PIN keeps being rejected — typically after a backup restore or phone migration, since the hardware key never leaves the original device, restored data can never be decrypted.\n\nThis cannot be undone.",
+  "resetVaultConfirm": "Delete & reset",
+  "storeErrorTitle": "Stored data can't be read",
+  "storeErrorBody": "AVA's local account database (manifest.json) is missing or corrupt. This can happen after an interrupted write or a partial restore. Retry first; if it keeps failing, reset and re-import your maFile backups.",
+  "storeRepair": "Attempt repair",
+  "storeActionFailed": "Action failed: {error}",
+  "@storeActionFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "pinSetupTitle": "Set unlock PIN",
+  "pinSetupPrompt": "Protect AVA with a 6-digit PIN. You'll enter it (or your fingerprint) to unlock.",
+  "pinLabel": "6-digit PIN",
+  "pinConfirmLabel": "Confirm PIN",
+  "pinSetButton": "Set PIN",
+  "settingsSet": "Set",
+  "pinChangeTitle": "Change PIN",
+  "pinCurrentLabel": "Current PIN",
+  "pinNewLabel": "New PIN",
+  "pinSixDigits": "Enter a 6-digit PIN.",
+  "pinMismatch": "The PINs don't match.",
+  "unlockBiometricReason": "Unlock AVA",
+  "settingsBiometric": "Biometric unlock",
+  "settingsBiometricDesc": "Unlock with your fingerprint or device PIN; the passkey is stored in the device keystore.",
+  "settingsBiometricNeedPasskey": "Set an encryption passkey first.",
+  "settingsBiometricUnavailable": "No biometrics or device lock set up on this device.",
+  "settingsBiometricEnabled": "Biometric unlock enabled.",
+  "settingsHoldConfirm": "Hold to confirm",
+  "settingsHoldConfirmDesc": "Irreversible accepts (trades, confirmations) require press-and-hold. When off, a single tap acts immediately; batch actions still ask first.",
+  "settingsDeleteHold": "Hold to delete",
+  "settingsDeleteHoldDesc": "The Delete button in the removal dialog must be held until it charges up — an accidental tap can't remove an account.",
+  "accountSessionInvalid": "Sign-in invalid — tap to log in again",
+  "settingsHaptics": "Haptic feedback",
+  "settingsHapticsDesc": "Vibration ticks while holding to confirm and on completion.",
+  "settingsBlockScreenshots": "Block screenshots",
+  "settingsBlockScreenshotsDesc": "Hides AVA from screenshots, screen recording and the recent-apps preview. Also blanks the window during screen sharing, and stops you attaching screenshots to feedback.",
+  "passkeyLabel": "Passkey",
+  "accountsEmpty": "No accounts yet. Import a maFile or log in to add one.",
+  "emptyAddAccount": "Add account",
+  "accountReady": "Ready",
+  "tutCodeTitle": "Live token",
+  "tutCodeBody": "Tap the big code to copy it. Tap the account name to cycle username / nickname / SteamID.",
+  "tutSwipeRightTitle": "Swipe right → confirmations",
+  "tutSwipeRightBody": "Swipe an account to the right to open its trade confirmations.",
+  "tutSwipeLeftTitle": "Swipe left → more actions",
+  "tutSwipeLeftBody": "Swipe left to refresh the session, export the maFile, or remove the account.",
+  "tutLongPressTitle": "Long-press → inventory & market",
+  "tutLongPressBody": "Long-press an account to browse its inventory and list items on the Community Market.",
+  "tutPullTitle": "Pull to refresh",
+  "tutPullBody": "Pull the account list down to refresh avatars and check pending sign-ins.",
+  "tutSkip": "Skip",
+  "tutNext": "Next",
+  "tutDone": "Got it",
+  "settingsTutorial": "Gesture tutorial",
+  "settingsTutorialDesc": "Replay the home-screen walkthrough (swipes, long-press, pull-to-refresh).",
+  "settingsTutorialReplay": "Replay",
+  "welcomeTitle": "Welcome to AVA",
+  "welcomeSubtitle": "Your authenticator is stored encrypted on this device. Choose how to begin.",
+  "welcomeLoginCta": "Log in to Steam",
+  "welcomeLoginSub": "Set up a new authenticator",
+  "welcomeImportCta": "Import .maFile",
+  "welcomeImportSub": "Migrate an existing account",
+  "welcomeSyncCta": "Restore from sync",
+  "welcomeSyncSub": "Pull your accounts from an existing sync library",
+  "copyCode": "Copy code",
+  "codeCopied": "Login code copied to clipboard",
+  "copied": "Copied to clipboard",
+  "copySteamId": "Copy SteamID",
+  "pendingTitle": "Pending",
+  "pendingTabConfirmations": "Confirmations",
+  "pendingTabOffers": "Trade offers",
+  "confirmationsTitle": "Confirmations",
+  "confirmationsEmpty": "No pending confirmations.",
+  "confirmationsRefresh": "Refresh",
+  "confAccept": "Accept",
+  "confDecline": "Decline",
+  "confSelectAll": "Select all",
+  "confAcceptSelected": "Accept selected",
+  "confDeclineSelected": "Decline selected",
+  "confAcceptAll": "Accept all",
+  "confRejectAll": "Reject all",
+  "confAcceptAllConfirm": "Accept all {count} confirmations?",
+  "@confAcceptAllConfirm": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "confRejectAllConfirm": "Reject all {count} confirmations?",
+  "@confRejectAllConfirm": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "confAcceptAllWarn": "This approves every pending trade and market listing at once. Make sure you recognize all of them.",
+  "confRejectAllWarn": "This cancels every pending confirmation at once.",
+  "confPending": "{count} pending",
+  "@confPending": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "confAllProcessed": "All processed",
+  "confTypeTrade": "Trade",
+  "confTypeMarket": "Market listing",
+  "confTypeOther": "Confirmation",
+  "confTypeFamilyJoin": "Family invite",
+  "confTypeApiKey": "API key",
+  "confTypePhoneChange": "Phone change",
+  "confTypeAccountRecovery": "Account recovery",
+  "confTypeFeatureOptOut": "Feature opt-out",
+  "confProcessing": "Processing {count} confirmation(s)…",
+  "@confProcessing": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "confResult": "{ok} succeeded, {fail} failed",
+  "@confResult": {
+    "placeholders": {
+      "ok": {
+        "type": "int"
+      },
+      "fail": {
+        "type": "int"
+      }
+    }
+  },
+  "confNeedsLogin": "Session expired — sign in again to refresh this account.",
+  "confRejected": "Steam rejected the confirmation request. This usually means the maFile does not match the authenticator currently on the account (common with purchased accounts) — remove the authenticator and link it again, or import the right maFile. A large clock drift can also cause this.",
+  "offersSegReceived": "Received",
+  "offersSegSent": "Sent",
+  "offersSegHistory": "History",
+  "offersEmpty": "No trade offers.",
+  "offerGift": "Gift — you give nothing",
+  "offerOneSided": "You give items and receive nothing",
+  "offerEscrow": "Items will be held by Steam before delivery",
+  "offerAcceptHold": "Hold to accept",
+  "offerDecline": "Decline",
+  "offerCancel": "Cancel offer",
+  "offerReceiveLabel": "You receive",
+  "offerGiveLabel": "You give",
+  "offerAccepted": "Offer accepted — confirm it in the Confirmations tab",
+  "offerAcceptedNoConf": "Offer accepted.",
+  "offerActionFailed": "Action failed: {msg}",
+  "@offerActionFailed": {
+    "placeholders": {
+      "msg": {
+        "type": "String"
+      }
+    }
+  },
+  "offerDeclined": "Offer declined.",
+  "offerCanceled": "Offer canceled.",
+  "pendingTabInvites": "Invites",
+  "famInviteTitle": "「{groupName}」 invited you to join",
+  "@famInviteTitle": {
+    "placeholders": {
+      "groupName": {
+        "type": "String"
+      }
+    }
+  },
+  "famInviteTitleGeneric": "Family group invite",
+  "famInviteFrom": "Invited by {inviter}",
+  "@famInviteFrom": {
+    "placeholders": {
+      "inviter": {
+        "type": "String"
+      }
+    }
+  },
+  "famInviteRole": "Role: {role}",
+  "@famInviteRole": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "famInviteSlots": "Members {used}/{total}",
+  "@famInviteSlots": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "famRoleAdult": "Adult",
+  "famRoleChild": "Child",
+  "famRoleUnknown": "Role #{n}",
+  "@famRoleUnknown": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "famPreflightTitle": "Join checks",
+  "famCheckWalletMatch": "Wallet region matches",
+  "famCheckWalletMismatch": "Wallet region doesn't match — Steam restricts joining",
+  "famCheckIpMatch": "Usual IP matches",
+  "famCheckIpMismatch": "IP doesn't match your usual location",
+  "famCheckCooldown": "Joining locks family-group switching for 1 year (Steam cooldown)",
+  "famJoinRestricted": "Steam blocked this join (restriction {code})",
+  "@famJoinRestricted": {
+    "placeholders": {
+      "code": {
+        "type": "int"
+      }
+    }
+  },
+  "famInviteJoinHold": "Hold to join",
+  "famInviteAwaiting2fa": "Waiting for confirmation — check the Confirmations tab",
+  "famInviteJoined": "Joined ✓",
+  "famInviteViewGroup": "View family group ›",
+  "famJoinSent": "Join requested — confirm it in the Confirmations tab",
+  "famJoinDone": "Joined the family group.",
+  "famJoinFailed": "Join failed: {msg}",
+  "@famJoinFailed": {
+    "placeholders": {
+      "msg": {
+        "type": "String"
+      }
+    }
+  },
+  "famInvitesEmpty": "No pending family invites.",
+  "famAccountAction": "Family group",
+  "famNotInGroup": "This account isn't in a family group.",
+  "famSummaryMembers": "Members {used}/{total}",
+  "@famSummaryMembers": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "famSummaryCooldown": "Cooldown {days}d",
+  "@famSummaryCooldown": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "famInvitesSection": "Invites",
+  "famSectionMembers": "Members",
+  "famMemberYou": "(you)",
+  "famSectionPending": "Pending",
+  "famPendingComingSoon": "Purchase approval is coming in a future update.",
+  "deviceSessionsAction": "Devices",
+  "deviceSessionsTitle": "Logged-in devices",
+  "deviceSessionsEmpty": "No active devices for this account.",
+  "deviceRevokeAction": "Sign out",
+  "deviceRevokeConfirm": "Sign \"{name}\" out of your Steam account? It will need to log in again.",
+  "@deviceRevokeConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "deviceRevokeDone": "Signed \"{name}\" out.",
+  "@deviceRevokeDone": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "deviceRevokeFailed": "Couldn't sign the device out: {error}",
+  "@deviceRevokeFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "deviceCurrent": "(this device)",
+  "deviceSignedOut": "signed out",
+  "deviceUnnamed": "Unknown device",
+  "deviceLastSeen": "active {age} ago",
+  "@deviceLastSeen": {
+    "placeholders": {
+      "age": {
+        "type": "String"
+      }
+    }
+  },
+  "devicePlatformSteam": "Steam client",
+  "devicePlatformWeb": "Web browser",
+  "devicePlatformMobile": "Mobile app",
+  "devicePlatformUnknown": "Unknown",
+  "deviceAgeDays": "{n}d",
+  "@deviceAgeDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "deviceAgeHours": "{n}h",
+  "@deviceAgeHours": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "deviceAgeMinutes": "{n}m",
+  "@deviceAgeMinutes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "deviceAgeNow": "just now",
+  "keyRedeemAction": "Redeem key",
+  "keyRedeemTitle": "Redeem a Steam key",
+  "keyRedeemFor": "Activating on {account}",
+  "@keyRedeemFor": {
+    "placeholders": {
+      "account": {
+        "type": "String"
+      }
+    }
+  },
+  "keyRedeemHint": "XXXXX-XXXXX-XXXXX",
+  "keyRedeemPaste": "Paste",
+  "keyRedeemSubmit": "Redeem",
+  "keyRedeemNote": "Activation is permanent and adds the product to this account. Steam blocks activations for about an hour after a few rejected keys, so check the code before submitting.",
+  "keyRedeemConfirm": "Activate this key on {account}? It can't be undone or moved to another account afterwards.",
+  "@keyRedeemConfirm": {
+    "placeholders": {
+      "account": {
+        "type": "String"
+      }
+    }
+  },
+  "keyRedeemDone": "Key activated.",
+  "keyRedeemGranted": "Added to the library:",
+  "keyRedeemNoProducts": "Steam accepted the key but didn't name the product. Check the account's library.",
+  "keyRedeemNetworkError": "Couldn't reach Steam. If the request timed out, Steam may still have processed it — check the account's library before trying the key again.",
+  "keyErrInvalid": "Steam doesn't recognize this code. Check it for typos — letters and digits like 0/O and 1/I are easy to mix up.",
+  "keyErrAlreadyOwned": "This account already owns the product.",
+  "keyErrAlreadyActivated": "This key has already been used — on this account or another one.",
+  "keyErrRegionLocked": "This product can't be activated in the account's country.",
+  "keyErrNeedsBaseProduct": "This is DLC or an expansion; the account needs the base game first.",
+  "keyErrNeedsPs3Login": "This product has to be played on a PlayStation®3 system before it can be activated.",
+  "keyErrRateLimited": "Too many rejected keys recently. Steam blocks activations for about an hour — try again later.",
+  "keyErrUnknown": "Steam rejected the key (code {code}).",
+  "@keyErrUnknown": {
+    "placeholders": {
+      "code": {
+        "type": "int"
+      }
+    }
+  },
+  "loginOrApprove": "…or just tap “Allow” in your Steam mobile app.",
+  "addErrPresent": "This account already has an authenticator.",
+  "addErrConfirmEmail": "Please confirm the email Steam sent, then retry.",
+  "addErrLocked": "This account is locked/restricted by Steam — recover it at help.steampowered.com before adding an authenticator.",
+  "addErrRateLimited": "Too many attempts. Please wait a while and try again.",
+  "addErrFailed": "Failed to add authenticator.",
+  "addErrSaveFailed": "Couldn't save the authenticator to this device, so setup was stopped before it took effect. Write down this revocation code and remove the pending authenticator from your account, then try again: {code}",
+  "@addErrSaveFailed": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "addErrBadSms": "Wrong SMS code, please try again.",
+  "debugLog": "Debug log",
+  "debugLogDesc": "Network trace for diagnosing login / confirmations",
+  "feedbackTitle": "Feedback",
+  "feedbackDesc": "Found a bug or have an idea? Send it straight to the developer, or open a GitHub issue for public discussion.",
+  "feedbackSend": "Send feedback",
+  "feedbackMessageLabel": "Your feedback",
+  "feedbackMessageHint": "What broke / what would you like?",
+  "feedbackContactLabel": "Contact (optional)",
+  "feedbackContactHint": "Email or username — only if you want a reply",
+  "feedbackAttachNote": "Sent along with your message: {meta}",
+  "@feedbackAttachNote": {
+    "placeholders": {
+      "meta": {
+        "type": "String"
+      }
+    }
+  },
+  "feedbackSent": "Feedback sent — thank you!",
+  "feedbackFailed": "Couldn't send. Check your network and try again.",
+  "feedbackRefused": "The relay refused this report: {reason}",
+  "@feedbackRefused": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "feedbackRelayDown": "The feedback service is having trouble on its end ({reason}). Your network is fine — please try again later.",
+  "@feedbackRelayDown": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "feedbackAttachLog": "Attach debug log",
+  "feedbackAttachLogHint": "Recent network trace; may include account names / SteamIDs",
+  "feedbackLogConsentBody": "The debug log contains recent network-trace lines from this session. It may include your account names and SteamIDs — never your secrets, tokens or passwords. It is sent only together with this report, as described in the Privacy Policy.",
+  "feedbackLogConsentAgree": "Agree",
+  "backupReminderTitle": "Back up your secrets",
+  "backupReminderBody": "AVA keeps your authenticator data on this device only. Back up your maFiles somewhere safe. Your revocation code (R-code) is shown only once, when you first add an authenticator — write it down and keep it then; it is your last resort for removing the authenticator if this device is ever lost.",
+  "backupReminderOk": "Got it",
+  "debugCopyAll": "Copy all",
+  "debugCopied": "Log copied",
+  "debugEmpty": "No log yet.",
+  "commonOpen": "Open",
+  "commonClear": "Clear",
+  "addErrFinalize": "Finalize failed: {detail}",
+  "@addErrFinalize": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "loginTitle": "Log in to Steam",
+  "loginUsername": "Username",
+  "loginPassword": "Password",
+  "loginShowPassword": "Show password",
+  "loginHidePassword": "Hide password",
+  "loginSavePassword": "Save password",
+  "loginSavePasswordHint": "Kept in this account's maFile for automatic session refresh; an unencrypted export will contain it.",
+  "loginButton": "Log in",
+  "loginErrInvalidPassword": "Wrong account name or password.",
+  "loginErrRateLimited": "Too many attempts — please wait a while and try again.",
+  "loginErrCodeMismatch": "That code didn't match — check it and try again.",
+  "loginViaQr": "Log in with QR code",
+  "loginViaCredentials": "Log in with password",
+  "loginScanWithApp": "Scan this code with the Steam mobile app",
+  "loginNeedGuardCode": "Enter the Steam Guard code",
+  "loginNeedEmailCode": "Enter the code sent to your email",
+  "loginSubmitCode": "Submit",
+  "loginWaiting": "Waiting for confirmation…",
+  "loginStepCredentials": "Credentials",
+  "loginStepConfirm": "Confirm",
+  "loginStepDone": "Done",
+  "loginWaitingDesc": "Approve this sign in on the Steam mobile app. You can also use an email code or QR sign-in.",
+  "loginFailed": "Login failed: {error}",
+  "@loginFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "approveTitle": "Approve sign in",
+  "approveScanPrompt": "Scan the QR code shown on the device you want to sign in.",
+  "approvePastePrompt": "Or paste the QR code link here",
+  "approveButton": "Approve",
+  "approveReject": "Reject",
+  "approveSuccess": "Sign in approved.",
+  "approveRejected": "Sign in rejected.",
+  "approveBadCode": "That's not a Steam sign-in QR code.",
+  "approveLocation": "Location",
+  "approveDevice": "Device",
+  "approveWarnStranger": "Didn't start this sign-in yourself? Reject it.",
+  "approveRememberPassword": "Remember my password on this device",
+  "approvePickImage": "Pick QR code from gallery",
+  "approveNoQrInImage": "No QR code found in that image.",
+  "importTitle": "Import account",
+  "importPickFile": "Choose a .maFile",
+  "importSuccess": "Account imported.",
+  "importFailed": "Failed to import: {error}",
+  "@importFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "importDuplicateTitle": "Account already exists",
+  "importDuplicateBody": "This maFile is for {name}, which is already on this device. Overwrite the stored account with the imported file? Its cached avatar, saved password, and existing session are kept when the file doesn't include them.",
+  "@importDuplicateBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "importDuplicateBodyUnreadable": "This maFile is for {name}, which exists on this device but its stored data can no longer be read. Importing will replace it entirely.",
+  "@importDuplicateBodyUnreadable": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "importDuplicateOverwrite": "Overwrite",
+  "importSessionDeadTitle": "Activate this account?",
+  "importSessionDeadBody": "The Steam session in this maFile has expired. Sign in now to enable confirmations and login approvals — the Steam Guard code will be filled in automatically.",
+  "importSessionLater": "Later",
+  "sdaImportAction": "Import an SDA folder",
+  "sdaImportHint": "Select .maFile files to import in bulk. manifest.json is optional for unencrypted files. For encrypted SDA files, select manifest.json too; it contains the decryption parameters.",
+  "sdaImportNoManifest": "No manifest.json in that selection. Select it together with the .maFile files.",
+  "sdaImportBadManifest": "That manifest.json can't be read: {error}",
+  "@sdaImportBadManifest": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "sdaImportPassTitle": "SDA encryption passphrase",
+  "sdaImportPassBody": "These maFiles are encrypted. Enter the passphrase you set in Steam Desktop Authenticator.",
+  "sdaImportWrongPass": "That passphrase didn't decrypt any of the files.",
+  "sdaImportDone": "{count, plural, =1{1 account imported.} other{{count} accounts imported.}}",
+  "@sdaImportDone": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sdaImportSkipped": "{count, plural, =1{1 account was skipped: {names}} other{{count} accounts were skipped: {names}}}",
+  "@sdaImportSkipped": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "sdaImportNothing": "Nothing was imported.",
+  "updateAvailable": "Version {version} is available",
+  "@updateAvailable": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "updateView": "View",
+  "updateDismiss": "Skip",
+  "settingsUpdateCheck": "Check for updates on launch",
+  "settingsUpdateCheckDesc": "One request to the version endpoint per launch. No account data; the endpoint keeps no logs.",
+  "importSessionLoginNow": "Sign in now",
+  "actionExport": "Export maFile",
+  "actionLoginRequests": "Sign-in requests",
+  "loginRequestTitle": "Approve sign-in?",
+  "loginRequestBody": "{device} is signing in to your Steam account from {location}.",
+  "@loginRequestBody": {
+    "placeholders": {
+      "device": {
+        "type": "String"
+      },
+      "location": {
+        "type": "String"
+      }
+    }
+  },
+  "loginRequestApprove": "Allow",
+  "loginRequestDeny": "Deny",
+  "loginNoPending": "No pending sign-in requests.",
+  "loginNeedSession": "Sign in to refresh this account's session first.",
+  "loginApproved": "Sign-in allowed.",
+  "loginDenied": "Sign-in denied.",
+  "exportFailed": "Failed to export: {error}",
+  "@exportFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "exportWarnTitle": "Export unencrypted maFile?",
+  "exportWarnBody": "The exported .maFile is NOT encrypted. It holds this account’s Steam Guard secrets and revocation code — anyone with the file can take over your authenticator. Store it somewhere safe and delete it when done.",
+  "exportIncludePassword": "Also include the saved Steam password (not recommended)",
+  "addAuthTitle": "Add authenticator",
+  "addAuthPhonePrompt": "Enter your phone number (with country code)",
+  "addAuthSmsPrompt": "Enter the SMS code sent to your phone",
+  "addAuthEmailPrompt": "Enter the activation code Steam emailed you",
+  "addAuthRevocationWarn": "Write down your revocation code: {code}",
+  "@addAuthRevocationWarn": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "addAuthConfirmRevocation": "Re-enter your revocation code to confirm you saved it",
+  "addAuthLinked": "Authenticator linked successfully.",
+  "addAuthStepPhone": "Phone",
+  "addAuthStepSms": "Activate",
+  "addAuthStepRevocation": "Revocation",
+  "addPresentTitle": "This account already has an authenticator",
+  "addPresentIntro": "Steam allows only one mobile authenticator per account. Remove the existing one, then tap Retry.",
+  "addPresentStep1": "Still have the old phone or Steam app? Open it → Steam Guard → Remove Authenticator.",
+  "addPresentStep2": "Have your revocation code (Rxxxxx)? Open the page below and choose “Remove Authenticator”.",
+  "addPresentStep3": "Lost access to both? Use Steam Support → Help → Steam Guard Mobile Authenticator.",
+  "addPresentManageUrl": "store.steampowered.com/twofactor/manage",
+  "addPresentCopiedUrl": "Link copied",
+  "addPresentFallbackTitle": "Can't receive the email?",
+  "addMoveInButton": "Move the authenticator to this device",
+  "addMoveInBlurb": "Steam will email this account a code. No 15-day trade hold.",
+  "addMoveInSending": "Sending the code…",
+  "addMoveInCodePrompt": "Enter the code Steam emailed you",
+  "addMoveInWarn": "Once you confirm: the authenticator on your old phone stops working immediately, and your old revocation code (Rxxxxx) is replaced by a new one. This cannot be undone.",
+  "addMoveInConfirm": "Move it here",
+  "addMoveInDone": "Authenticator moved to this device.",
+  "addMoveInPopBlocked": "Moving the authenticator — please wait.",
+  "addErrBadChallengeCode": "That code isn't right. Check the email and try again.",
+  "addMoveInSaveFailed": "The authenticator moved to this account, but AVA could NOT save it to this device. Your old authenticator is already dead, so these are the only copies — write them down NOW before closing this screen.\n\nRevocation code: {code}\n\nSecret: {secret}",
+  "@addMoveInSaveFailed": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "secret": {
+        "type": "String"
+      }
+    }
+  },
+  "addMoveInCopySecrets": "Copy",
+  "addMoveInCopied": "Copied",
+  "moveInRescueDismiss": "I saved them — dismiss",
+  "moveInRescueDismissTitle": "Discard these secrets?",
+  "moveInRescueDismissBody": "AVA holds no other copy. If you haven't written down the revocation code and secret, you will permanently lose access to this authenticator.",
+  "moveInRescueDismissConfirm": "I saved them",
+  "commonRetry": "Retry",
+  "commonCopy": "Copy link",
+  "commonRefresh": "Refresh",
+  "commonExport": "Export",
+  "commonDelete": "Delete",
+  "settingsEncryption": "Encryption",
+  "settingsEncryptionDesc": "Your local maFiles are encrypted with a random 256-bit key (AES-256-GCM) held in the device Keystore; your 6-digit PIN unlocks it.",
+  "settingsThemeDesc": "Switch the whole UI style.",
+  "settingsAppearance": "Appearance",
+  "settingsAppearanceDesc": "Light or dark for the standard look. A skin overrides this while active.",
+  "settingsTextSize": "Text size",
+  "settingsTextSizeDesc": "Applies on top of the system font size.",
+  "textSizeSmall": "Small",
+  "textSizeMedium": "Medium",
+  "textSizeLarge": "Large",
+  "settingsSkin": "Skins",
+  "settingsSkinDesc": "Full-styled looks with their own fonts and effects.",
+  "themeSystem": "System",
+  "skinNone": "None",
+  "settingsChange": "Change",
+  "settingsSetPasskey": "Set / change encryption passkey",
+  "settingsAutoConfirmMarket": "Auto-confirm market transactions",
+  "settingsAutoConfirmMarketDesc": "Pre-ticks the confirm box when you list an item, so a new listing is confirmed right after it's created. It never confirms anything in the background.",
+  "settingsLanguage": "Language",
+  "settingsLanguageSystem": "System default",
+  "settingsTheme": "Theme",
+  "themeNeon": "Neon",
+  "themePixel": "Pixel",
+  "themeDark": "Dark",
+  "themeLight": "Light",
+  "settingsAbout": "About",
+  "aboutTagline": "An open-source Steam Guard authenticator, built with Flutter.",
+  "aboutSourceCode": "Source code",
+  "aboutAuthor": "Author",
+  "aboutLicense": "License",
+  "aboutPrivacy": "Privacy policy",
+  "privacyConsentTitle": "Your privacy",
+  "privacyConsentBody": "AVA keeps your Steam accounts and secrets on this device — they are never uploaded, unless you set up the optional sync to a server you choose, where everything is encrypted on this device first. There is no account to create. Steam requests go straight to Valve. Two of the developer's own services are contacted only when they are needed: Pro entitlement checks, and feedback (only when you press send). The Play version also shows ads on the free tier. There is no tracking or analytics. All of it is spelled out in the Privacy Policy — by continuing, you accept it.",
+  "privacyUpdateTitle": "Privacy Policy updated",
+  "privacyUpdateBody": "The privacy notice has changed since you accepted it. New: AVA can now sync your account library between your devices, through a server you choose — off by default, everything encrypted on this device before upload, and the developer runs no sync server. Please read the current notice below.",
+  "privacyConsentScrollHint": "Scroll to the end to continue",
+  "privacyConsentRead": "Read the full Privacy Policy",
+  "privacyConsentAgree": "Agree & continue",
+  "privacyConsentExit": "Exit",
+  "actionMarket": "Inventory / Market",
+  "marketTabInventory": "Inventory",
+  "marketTabListings": "My listings",
+  "marketSelectGame": "Select a game",
+  "marketNoItems": "No items in this inventory.",
+  "marketNotMarketable": "Not marketable",
+  "marketSellTitle": "List for sale",
+  "marketYouReceive": "You receive",
+  "marketBuyerPays": "Buyer pays",
+  "marketLowest": "Lowest",
+  "marketMedian": "Median",
+  "marketHigh": "High",
+  "marketLow": "Low",
+  "marketPriceUnavailable": "Market price unavailable",
+  "marketListButton": "List for sale",
+  "marketListed": "Listed — confirm it to finish.",
+  "marketListedDone": "Listed and confirmed.",
+  "marketListedPartial": "Listed {listed} of {total} — the rest failed; confirm any pending in Confirmations.",
+  "@marketListedPartial": {
+    "placeholders": {
+      "listed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "marketListedSessionExpired": "Listed {listed} of {total}, then the session expired — sign in again and confirm them.",
+  "@marketListedSessionExpired": {
+    "placeholders": {
+      "listed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "marketConfirmPartial": "Listed — {ok} of {total} confirmed; finish the rest in Confirmations.",
+  "@marketConfirmPartial": {
+    "placeholders": {
+      "ok": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "marketAutoConfirm": "Auto-confirm the listing",
+  "marketQuantity": "Quantity",
+  "marketMax": "Max",
+  "marketListFailed": "Listing failed: {error}",
+  "@marketListFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "marketInvalidPrice": "Enter a valid price.",
+  "marketCancel": "Cancel listing",
+  "marketCancelled": "Listing cancelled.",
+  "marketNoListings": "No active listings.",
+  "marketFeeNote": "Steam + game fees are added on top of what you receive.",
+  "aboutLicenses": "Open-source licenses",
+  "aboutCredits": "Credits",
+  "aboutCreditsBody": "Inspired by Steam Desktop Authenticator and compatible with its maFile format. Independently built with Flutter, Riverpod, Dio, PointyCastle, mobile_scanner, image and other open-source libraries.",
+  "actionLogin": "Log in / refresh session",
+  "actionConfirmations": "Pending",
+  "actionRemove": "Remove account",
+  "actionImport": "Import",
+  "actionAddAuthenticator": "Add authenticator",
+  "commonCancel": "Cancel",
+  "commonOk": "OK",
+  "commonConfirm": "Confirm",
+  "commonClose": "Close",
+  "commonError": "Error",
+  "sessionExpired": "Your Steam session has expired. Please log in again.",
+  "removeConfirm": "Remove this account from this device? Make sure you have your maFile backed up.",
+  "settingsPro": "AVA Pro",
+  "proOpen": "View AVA Pro",
+  "proStatusFree": "Free plan",
+  "proStatusPro": "Pro · until {date}",
+  "@proStatusPro": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "proStatusVip": "VIP · until {date}",
+  "@proStatusVip": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "proStatusLifetime": "Pro · lifetime",
+  "proStatusActivations": "Active on: {classes}",
+  "@proStatusActivations": {
+    "placeholders": {
+      "classes": {}
+    }
+  },
+  "proStatusClassThisDevice": "{name} (this device)",
+  "@proStatusClassThisDevice": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "proDeviceClassAndroid": "Android",
+  "proDeviceClassWindows": "Windows",
+  "proDeviceClassLinux": "Linux",
+  "proDeviceClassMacos": "macOS",
+  "paywallTitle": "AVA Pro",
+  "paywallPerksTitle": "Pro perks — core security features stay free forever.",
+  "paywallPerkSkins": "Theme packs: Neon & Pixel skins",
+  "paywallPerkNoAds": "No banner ads",
+  "paywallPerkFuture": "Coming later: cloud sync, trade notifications",
+  "paywallPlayTitle": "Unlock via Google Play",
+  "paywallSubscribe": "Subscribe · $0.99/mo",
+  "paywallWatchAd": "Watch an ad · 3-day VIP",
+  "paywallRestore": "Restore purchase",
+  "paywallCnTitle": "Unlock via Afdian",
+  "paywallAfdianIntro": "Sponsor ¥5/month on Afdian, then enter the order number here to unlock.",
+  "paywallOpenAfdian": "Open Afdian",
+  "paywallOrderHint": "Afdian order number",
+  "paywallRedeem": "Unlock",
+  "paywallBetaTitle": "Beta thank-you",
+  "paywallBetaIntro": "Beta testers get lifetime Pro — enter your code.",
+  "paywallBetaHint": "Lifetime code",
+  "paywallBetaRedeem": "Redeem",
+  "proResultSuccess": "Unlocked — thank you!",
+  "proErrCanceled": "Canceled.",
+  "proErrNetwork": "Network error — try again later.",
+  "proErrNotConfigured": "Not available in this build yet.",
+  "proErrNoSubscription": "No active subscription on your Play Store's current account. Subscribed with a different Google account? Switch to it in the Play Store app (top-right avatar), then retry.",
+  "proErrAlreadyOwned": "Your Play Store's current account already holds this subscription — tap Restore purchase instead.",
+  "proErrOrderBound": "This order is already bound to another user.",
+  "proErrOrderNotFound": "Order not found or plan mismatch.",
+  "proErrDeviceRevoked": "This device's slot was taken by a newer activation.",
+  "proErrNoVip": "Reward not confirmed yet — try again in a minute.",
+  "proErrPurchaseBound": "This subscription is tied to a different Google account. Retry, and in the account chooser pick the one your Play Store uses.",
+  "proErrPurchaseBoundKnown": "This subscription is tied to {account}. Retry, and pick that account in the chooser.",
+  "@proErrPurchaseBoundKnown": {
+    "placeholders": {
+      "account": {
+        "type": "String"
+      }
+    }
+  },
+  "proErrGeneric": "Failed: {code}",
+  "@proErrGeneric": {
+    "placeholders": {
+      "code": {}
+    }
+  },
+  "proErrCodeInvalid": "Code not recognized — check it for typos.",
+  "proErrCodeRedeemed": "This code is already active on another device. To move it here, email hi@dotslash.pro.",
+  "proErrCodeActivationLimit": "This code has switched devices too often recently. Try again later, or email hi@dotslash.pro.",
+  "proErrRateLimited": "Too many attempts. Wait a minute and try again.",
+  "proErrSlotOccupied": "In use: {slots}",
+  "@proErrSlotOccupied": {
+    "placeholders": {
+      "slots": {}
+    }
+  },
+  "proSlotEntry": "{name} ({time})",
+  "@proSlotEntry": {
+    "placeholders": {
+      "name": {},
+      "time": {}
+    }
+  },
+  "proSlotToday": "today",
+  "proSlotDaysAgo": "{n, plural, =1{1 day ago} other{{n} days ago}}",
+  "@proSlotDaysAgo": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "proErrRevoked": "This entitlement is no longer active. If you think this is a mistake, email hi@dotslash.pro.",
+  "privacyOptions": "Privacy options",
+  "skinProNotice": "Neon & Pixel skins are now Pro perks. Your selection is kept and comes back with Pro.",
+  "skinProNoticeDismiss": "Got it",
+  "syncTitle": "Sync",
+  "syncSetupTitle": "Set up sync",
+  "syncSettingsDesc": "Keep accounts in sync across devices through a server you control. Everything is encrypted before it leaves this device.",
+  "syncSetUp": "Set up sync…",
+  "syncStatusOk": "Up to date",
+  "syncStatusSyncing": "Syncing…",
+  "syncStatusErrorShort": "Last sync failed — open for details.",
+  "syncStatusConflicts": "{count} conflict(s) need your decision",
+  "@syncStatusConflicts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "syncLastSync": "Last sync: {time}",
+  "@syncLastSync": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "syncNever": "never",
+  "syncBackendTitle": "Where should the data live?",
+  "syncBackendWebdav": "WebDAV",
+  "syncBackendWebdavDesc": "Nextcloud, Jianguoyun (坚果云), a NAS — any WebDAV folder you control.",
+  "syncBackendGdrive": "Google Drive",
+  "syncBackendGdriveSoon": "Pro · coming later",
+  "syncServerTitle": "Server",
+  "syncServerHint": "Jianguoyun needs an app password (安全选项 → 添加应用密码), not your login password. A Nextcloud folder URL looks like https://cloud.example.com/remote.php/dav/files/USER/ava/.",
+  "syncServerUrlLabel": "WebDAV folder URL",
+  "syncServerFolderLabel": "Folder (optional)",
+  "syncServerFolderHint": "Leave empty to use the URL as-is; a name places the library in that subfolder, created if missing.",
+  "syncServerUserLabel": "Username",
+  "syncServerPasswordLabel": "Password / app password",
+  "syncTestConnection": "Test connection",
+  "syncErrUrl": "Enter a valid http(s) folder URL.",
+  "syncErrAuth": "The server rejected the username or password.",
+  "syncErrNetwork": "Could not reach the server: {detail}",
+  "@syncErrNetwork": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "syncErrServer": "The server answered with an error: {detail}",
+  "@syncErrServer": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "syncErrTls": "The server's certificate is not trusted.",
+  "syncTlsTitle": "Unknown server certificate",
+  "syncTlsBody": "This server's certificate is not trusted by the system. If it is your own server with a self-signed certificate, compare this fingerprint with the one shown on the server, and only trust it if they match exactly.\n\nSHA-256\n{fp}",
+  "@syncTlsBody": {
+    "placeholders": {
+      "fp": {
+        "type": "String"
+      }
+    }
+  },
+  "syncTlsTrust": "Trust this certificate",
+  "syncHttpPrivateTitle": "Unencrypted connection",
+  "syncHttpPrivateBody": "This is a plain-HTTP address on a private network. Your account data itself is encrypted end-to-end, but the server password travels unencrypted on your network.",
+  "syncHttpPublicTitle": "Plain HTTP across the internet",
+  "syncHttpPublicBody": "This address is public and the connection would be unencrypted: anyone between you and the server can read the server password and sign in to your server. The account data itself stays encrypted. Use HTTPS or a LAN address instead — continue only if you accept this risk.",
+  "syncHttpPublicHold": "Hold to allow anyway",
+  "syncContinue": "Continue",
+  "syncPassphraseNewTitle": "Set a sync passphrase",
+  "syncPassphraseNewBody": "Everything is encrypted with this passphrase before upload; the passphrase itself never leaves your devices.\n\nIf you lose it, the synced data cannot be recovered by anyone — there is no reset. At least 8 characters; length matters more than symbols.",
+  "syncPassphraseExistingTitle": "Enter the sync passphrase",
+  "syncPassphraseExistingBody": "This folder already holds a sync library with {count} account(s). Enter the passphrase it was created with.",
+  "@syncPassphraseExistingBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "syncPassphraseLabel": "Sync passphrase",
+  "syncPassphraseConfirmLabel": "Confirm passphrase",
+  "syncPassphraseTooShort": "At least 8 characters.",
+  "syncPassphraseMismatch": "The passphrases don't match.",
+  "syncPassphraseWrong": "That passphrase doesn't open this library.",
+  "syncPreviewTitle": "First sync",
+  "syncPreviewEmpty": "Nothing to transfer yet — accounts will sync automatically from now on.",
+  "syncPreviewPull": "Download to this device: {count} account(s)",
+  "@syncPreviewPull": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "syncPreviewPush": "Upload from this device: {count} account(s)",
+  "@syncPreviewPush": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "syncPreviewConflict": "On both sides with different content: {count} — you'll choose per account after connecting",
+  "@syncPreviewConflict": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "syncStart": "Start syncing",
+  "syncDoneTitle": "Sync is on",
+  "syncDoneBody": "Accounts now sync automatically. On a new device each account signs in again the first time you use it — accounts with a saved password do that by themselves; the others ask once.",
+  "syncDone": "Done",
+  "syncNeedsPassphrase": "The stored passphrase no longer matches the remote library — enter it again.",
+  "syncEnterPassphrase": "Enter passphrase",
+  "syncConditionalWarn": "This server ignores conditional writes, so two devices syncing at the same moment may overwrite each other. Syncing still works; avoid simultaneous changes on two devices.",
+  "syncConflictsTitle": "Conflicts",
+  "syncConflictTrashNote": "Whichever side you discard is kept in the sync trash for 30 days.",
+  "syncConflictEditEdit": "Changed on both devices",
+  "syncConflictEditDelete": "Changed here, deleted on another device",
+  "syncConflictDeleteEdit": "Deleted here, changed on another device",
+  "syncConflictKeepLocal": "Keep this device's",
+  "syncConflictKeepRemote": "Keep the other's",
+  "syncConflictLocalSide": "This device",
+  "syncConflictRemoteSide": "Other device",
+  "syncDeleted": "Deleted",
+  "syncConflictHasPassword": "Password saved",
+  "syncConflictNoPassword": "No saved password",
+  "syncAutoTitle": "Automatic sync",
+  "syncAutoDesc": "Sync at launch and after every change. Off means only the button below syncs.",
+  "syncPasswordsTitle": "Sync account passwords",
+  "syncPasswordsDesc": "Passwords let a new device sign in by itself. Changing this re-uploads every account.",
+  "syncAppSettingsTitle": "Sync app settings",
+  "syncAppSettingsDesc": "Appearance and behavior preferences (skin, theme, hold-to-confirm…) follow you to every device. Language and text size stay per-device.",
+  "syncNowButton": "Sync now",
+  "syncViewRemote": "View remote library",
+  "syncRemoteEmpty": "The remote library is empty.",
+  "syncRemoteDevices": "Devices",
+  "syncTrashTitle": "Sync trash",
+  "syncTrashEmpty": "Empty. Anything sync removes or replaces is kept here for 30 days.",
+  "syncTrashRestore": "Restore",
+  "syncTrashRestored": "Account restored.",
+  "syncTrashRestoreFailed": "This entry can't be decrypted with the current passphrase.",
+  "syncTrashReasonRemoteDelete": "deleted by another device",
+  "syncTrashReasonConflict": "replaced in a conflict",
+  "syncChangePassphrase": "Change sync passphrase",
+  "syncPassphraseChanged": "Passphrase changed; everything re-encrypted. Other devices will ask for the new passphrase.",
+  "syncPassphraseChangeFailed": "Passphrase not changed: {reason}",
+  "@syncPassphraseChangeFailed": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "syncDisconnect": "Disconnect sync",
+  "syncDisconnectBody": "This device stops syncing. The remote library can stay for your other devices — or be deleted from the server entirely.",
+  "syncDisconnectKeep": "Keep remote data",
+  "syncDisconnectDeleteHold": "Hold to delete remote data",
+  "netErrTls": "Couldn't open a secure connection to Steam. The connection was cut during the TLS handshake, which usually means the network is filtering it or is unstable. Try another network — or a proxy — and retry.",
+  "@netErrTls": {
+    "description": "Shown when the TLS handshake to Steam is cut — the issue-#6 case."
+  },
+  "netErrUnreachable": "Couldn't reach Steam. Check your connection and retry.",
+  "@netErrUnreachable": {
+    "description": "Shown when the socket to Steam could not be opened at all."
+  },
+  "netErrTimeout": "Steam didn't answer in time. The network may be slow or filtered.",
+  "@netErrTimeout": {
+    "description": "Shown when Steam did not answer within the client timeout."
+  },
+  "netErrCert": "Steam's certificate wasn't trusted, so AVA closed the connection. Something on this network may be inspecting traffic.",
+  "@netErrCert": {
+    "description": "Shown when Steam's TLS certificate failed verification."
+  },
+  "netErrServer": "Steam returned an error ({code}). This is usually temporary — try again shortly.",
+  "@netErrServer": {
+    "description": "Shown for a non-2xx HTTP status from Steam.",
+    "placeholders": {
+      "code": {
+        "type": "int"
+      }
+    }
+  },
+  "exportSaved": "Saved to {path}",
+  "@exportSaved": {
+    "description": "Snackbar after a desktop maFile export, naming the file the user chose.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "accountSearchHint": "Search accounts",
+  "accountSearchEmpty": "No matching accounts",
+  "accountSearchClear": "Clear search",
+  "portableMode": "Portable mode",
+  "portableEnable": "Enable portable mode",
+  "portableDisable": "Disable portable mode",
+  "portableOnHelp": "New accounts go to maFiles beside the app. Both libraries are read; portable copies take priority for duplicate accounts.",
+  "portableOffHelp": "New accounts go to AppData. Both unlocked libraries are read; local copies take priority for duplicate accounts.",
+  "portableCopyToUsb": "Also copy existing local accounts to maFiles beside the app?",
+  "portableCopyToLocal": "Also copy portable accounts back to AppData?",
+  "portableCopyHelp": "Copies are verified and the source is kept as a backup. Accounts already in the destination are skipped. Portable accounts are not included in this computer’s WebDAV sync.",
+  "portableNoCopy": "Switch only",
+  "portableCopy": "Copy and switch",
+  "portableSetPassword": "Set portable password",
+  "portableUnlock": "Unlock maFiles",
+  "portablePasswordHelp": "Use a separate password with at least 12 characters. Keep it safe: it is needed on other computers and cannot be reset.",
+  "portableUnlockHelp": "Enter this library’s password. For an encrypted SDA folder, use its SDA passphrase.",
+  "portableConfirmPassword": "Confirm password",
+  "portablePasswordMismatch": "Passwords do not match.",
+  "portableWrongPassword": "Wrong password, or this library cannot be unlocked.",
+  "portableFailed": "The operation could not finish. The source library was kept.",
+  "portableDone": "Mode updated. Source accounts were kept.",
+  "portableSkipped": "Existing accounts skipped",
+  "portableUnreadable": "This library is damaged or still depends on another Windows installation’s key. Restore a maFile export; the source files have not been changed."
+}
